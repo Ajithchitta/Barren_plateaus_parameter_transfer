@@ -1,0 +1,38 @@
+init-train step 0 loss 0.2445
+init-train step 25 loss 0.0416
+init-train step 50 loss 0.0285
+init-train step 75 loss 0.0242
+init-train step 100 loss 0.0241
+init-train step 125 loss 0.0223
+init-train step 150 loss 0.0229
+init-train step 175 loss 0.0222
+init-train step 200 loss 0.0223
+init-train step 225 loss 0.0228
+init-train step 250 loss 0.0219
+init-train step 275 loss 0.0229
+initializer trained in 120s
+n=10 h=0.30 done
+n=12 h=0.30 done
+n=10 h=0.53 done
+n=12 h=0.53 done
+n=14 h=0.30 done
+n=10 h=0.76 done
+n=12 h=0.76 done
+n=10 h=0.99 done
+n=10 h=1.21 done
+n=14 h=0.53 done
+n=12 h=0.99 done
+n=10 h=1.44 done
+n=12 h=1.21 done
+n=10 h=1.67 done
+n=14 h=0.76 done
+n=12 h=1.44 done
+n=10 h=1.90 done
+n=12 h=1.67 done
+n=14 h=0.99 done
+n=12 h=1.90 done
+n=14 h=1.21 done
+n=14 h=1.44 done
+n=14 h=1.67 done
+n=14 h=1.90 done
+total 405s

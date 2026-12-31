@@ -1,0 +1,66 @@
+init-train step 0 loss 0.2445
+init-train step 25 loss 0.0416
+init-train step 50 loss 0.0285
+init-train step 75 loss 0.0242
+init-train step 100 loss 0.0241
+init-train step 125 loss 0.0223
+init-train step 150 loss 0.0229
+init-train step 175 loss 0.0222
+init-train step 200 loss 0.0223
+init-train step 225 loss 0.0228
+init-train step 250 loss 0.0219
+init-train step 275 loss 0.0229
+init-train step 0 loss 0.2289
+init-train step 25 loss 0.0285
+init-train step 50 loss 0.0181
+init-train step 75 loss 0.0157
+init-train step 100 loss 0.0152
+init-train step 125 loss 0.0155
+init-train step 150 loss 0.0152
+init-train step 175 loss 0.0149
+init-train step 200 loss 0.0149
+init-train step 225 loss 0.0147
+init-train step 250 loss 0.0146
+init-train step 275 loss 0.0192
+n=8 source errors: [0.0968, 0.0678, 0.041, 0.0195, 0.0072, 0.0023, 0.0015, 0.0006, 0.0003, 0.0002, 0.0001, 0.0001]
+10 0.3 done
+10 1.67 done
+10 0.99 done
+12 0.53 done
+10 0.53 done
+10 1.9 done
+10 1.21 done
+12 0.76 done
+10 0.76 done
+10 1.44 done
+12 0.3 done
+12 0.99 done
+12 1.21 done
+12 1.9 done
+12 1.44 done
+14 0.76 done
+14 1.44 done
+14 0.3 done
+12 1.67 done
+14 0.99 done
+14 1.67 done
+14 0.53 done
+14 1.21 done
+14 1.9 done
+18 0.53 done
+18 0.76 done
+18 0.99 done
+18 1.21 done
+18 1.44 done
+18 1.67 done
+18 1.9 done
+16 0.3 done
+16 0.99 done
+16 1.67 done
+16 0.53 done
+16 1.21 done
+16 1.9 done
+18 0.3 done
+16 0.76 done
+16 1.44 done
+total 1009s

@@ -1,0 +1,105 @@
+{
+ "shots": {
+  "K0-same_shots_per_circuit": {
+   "K": 0,
+   "budget": "same_shots_per_circuit",
+   "circuits": 1,
+   "shots_per_circuit": 1000,
+   "total_shots": 1000,
+   "mean_std": 0.01033778178216997,
+   "max_bias": 0.0017874721701230945,
+   "variance_ratio_vs_uncut": 1.0,
+   "shots_overhead_for_same_precision": 1.0
+  },
+  "K1-same_shots_per_circuit": {
+   "K": 1,
+   "budget": "same_shots_per_circuit",
+   "circuits": 31,
+   "shots_per_circuit": 1000,
+   "total_shots": 31000,
+   "mean_std": 0.01211782693581728,
+   "max_bias": 0.0032743849727339958,
+   "variance_ratio_vs_uncut": 1.3740254294350878,
+   "shots_overhead_for_same_precision": 42.59478831248772
+  },
+  "K1-same_total_shots": {
+   "K": 1,
+   "budget": "same_total_shots",
+   "circuits": 31,
+   "shots_per_circuit": 32,
+   "total_shots": 992,
+   "mean_std": 0.06415161565571298,
+   "max_bias": 0.017256864516358633,
+   "variance_ratio_vs_uncut": 38.50884349995188,
+   "shots_overhead_for_same_precision": 38.200772751952265
+  },
+  "K2-same_shots_per_circuit": {
+   "K": 2,
+   "budget": "same_shots_per_circuit",
+   "circuits": 168,
+   "shots_per_circuit": 1000,
+   "total_shots": 168000,
+   "mean_std": 0.015910829524485054,
+   "max_bias": 0.004009781420493137,
+   "variance_ratio_vs_uncut": 2.3688137979130515,
+   "shots_overhead_for_same_precision": 397.96071804939265
+  },
+  "K2-same_total_shots": {
+   "K": 2,
+   "budget": "same_total_shots",
+   "circuits": 168,
+   "shots_per_circuit": 5,
+   "total_shots": 840,
+   "mean_std": 0.34404307544894913,
+   "max_bias": 0.11973297723698245,
+   "variance_ratio_vs_uncut": 1107.569330946755,
+   "shots_overhead_for_same_precision": 930.3582379952741
+  }
+ },
+ "training": {
+  "K0-shotsNone": {
+   "final_err_median": 0.04729082163408718,
+   "final_errs": [
+    0.04800659575377441,
+    0.0411972411306232,
+    0.04729082163408718
+   ],
+   "circuit_runs": 2560,
+   "total_shots": 0,
+   "seconds_median": 11.546179294586182
+  },
+  "K0-shots1000": {
+   "final_err_median": 0.0473432191063865,
+   "final_errs": [
+    0.052228632362473326,
+    0.04404911674813145,
+    0.0473432191063865
+   ],
+   "circuit_runs": 2560,
+   "total_shots": 2560000,
+   "seconds_median": 23.298603534698486
+  },
+  "K1-shotsNone": {
+   "final_err_median": 0.047290821634089555,
+   "final_errs": [
+    0.048006595753769865,
+    0.041197241130625374,
+    0.047290821634089555
+   ],
+   "circuit_runs": 156160,
+   "total_shots": 0,
+   "seconds_median": 448.16727209091187
+  },
+  "K1-shots1000": {
+   "final_err_median": 0.04889042361543553,
+   "final_errs": [
+    0.04889042361543553,
+    0.04163507739888746,
+    0.049115810641359635
+   ],
+   "circuit_runs": 156160,
+   "total_shots": 156160000,
+   "seconds_median": 543.6963362693787
+  }
+ }
+}

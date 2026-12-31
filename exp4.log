@@ -1,0 +1,24 @@
+4a {'k': 3, 'n': 5, 'K': 1, 'max_value_diff': 1.1102230246251565e-16, 'max_grad_diff': 1.942890293094024e-16, 'fragment_circuits': 23, 'max_fragment_width': 3, 'time_uncut_s': 0.02548050880432129, 'time_cut_s': 0.277740478515625}
+4a {'k': 3, 'n': 5, 'K': 2, 'max_value_diff': 1.1102230246251565e-16, 'max_grad_diff': 2.8449465006019636e-16, 'fragment_circuits': 120, 'max_fragment_width': 4, 'time_uncut_s': 0.03657865524291992, 'time_cut_s': 2.5804340839385986}
+4a {'k': 4, 'n': 7, 'K': 1, 'max_value_diff': 1.3877787807814457e-16, 'max_grad_diff': 1.97758476261356e-16, 'fragment_circuits': 31, 'max_fragment_width': 4, 'time_uncut_s': 0.05096769332885742, 'time_cut_s': 0.7429606914520264}
+4a {'k': 4, 'n': 7, 'K': 2, 'max_value_diff': 2.7755575615628914e-16, 'max_grad_diff': 2.0816681711721685e-16, 'fragment_circuits': 168, 'max_fragment_width': 5, 'time_uncut_s': 0.07074546813964844, 'time_cut_s': 4.9163596630096436}
+4a {'k': 5, 'n': 9, 'K': 1, 'max_value_diff': 1.942890293094024e-16, 'max_grad_diff': 1.249000902703301e-16, 'fragment_circuits': 39, 'max_fragment_width': 5, 'time_uncut_s': 0.06401586532592773, 'time_cut_s': 1.2400014400482178}
+4a {'k': 5, 'n': 9, 'K': 2, 'max_value_diff': 2.498001805406602e-16, 'max_grad_diff': 1.7520707107365752e-16, 'fragment_circuits': 216, 'max_fragment_width': 6, 'time_uncut_s': 0.09133529663085938, 'time_cut_s': 8.382519721984863}
+4a {'k': 6, 'n': 11, 'K': 1, 'max_value_diff': 1.734723475976807e-16, 'max_grad_diff': 3.677613769070831e-16, 'fragment_circuits': 47, 'max_fragment_width': 6, 'time_uncut_s': 0.05989503860473633, 'time_cut_s': 1.1837689876556396}
+4a {'k': 6, 'n': 11, 'K': 2, 'max_value_diff': 2.1510571102112408e-16, 'max_grad_diff': 2.1510571102112408e-16, 'fragment_circuits': 264, 'max_fragment_width': 7, 'time_uncut_s': 0.08274149894714355, 'time_cut_s': 12.21400237083435}
+4b 0 [('same', 0.0118), ('same', 0.01295), ('same', 0.00799), ('same', 0.00803), ('same', 0.01092)]
+4b 1 [('same', 0.01194), ('same', 0.07003), ('same', 0.01154), ('same', 0.05976), ('same', 0.01021), ('same', 0.04412), ('same', 0.0113), ('same', 0.04656), ('same', 0.01559), ('same', 0.10029)]
+4b 2 [('same', 0.01306), ('same', 0.29814), ('same', 0.01721), ('same', 0.37106), ('same', 0.01371), ('same', 0.32882), ('same', 0.01997), ('same', 0.38422), ('same', 0.01562), ('same', 0.33798)]
+4c 0 1 None 0.0412 circuits=2560 11s
+4c 0 0 None 0.048 circuits=2560 13s
+4c 0 2 None 0.0473 circuits=2560 12s
+4c 0 1 1000 0.044 circuits=2560 23s
+4c 0 0 1000 0.0522 circuits=2560 23s
+4c 0 2 1000 0.0473 circuits=2560 24s
+4c 1 0 None 0.048 circuits=156160 448s
+4c 1 1 None 0.0412 circuits=156160 466s
+4c 1 0 1000 0.0489 circuits=156160 551s
+4c 1 1 1000 0.0416 circuits=156160 544s
+4c 1 2 None 0.0473 circuits=156160 444s
+4c 1 2 1000 0.0491 circuits=156160 506s
+total 1443s

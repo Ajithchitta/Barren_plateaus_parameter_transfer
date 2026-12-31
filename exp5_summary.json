@@ -1,0 +1,330 @@
+{
+ "summary": {
+  "10-learned": {
+   "n": 10,
+   "method": "learned",
+   "runs": 8,
+   "start_median": 0.004914585601583154,
+   "final_median": 0.004539216681351094,
+   "below2_final": 5
+  },
+  "10-learned_lr0.01": {
+   "n": 10,
+   "method": "learned_lr0.01",
+   "runs": 8,
+   "start_median": 0.004914585601583154,
+   "final_median": 0.004575137078138305,
+   "below2_final": 5
+  },
+  "10-learned_n4": {
+   "n": 10,
+   "method": "learned_n4",
+   "runs": 8,
+   "start_median": 0.008596332808418101,
+   "final_median": 0.0057119625267572915,
+   "below2_final": 5
+  },
+  "10-transfer_near": {
+   "n": 10,
+   "method": "transfer_near",
+   "runs": 8,
+   "start_median": 0.0028479286425083265,
+   "final_median": 0.0029864287377804636,
+   "below2_final": 6
+  },
+  "10-transfer_interp": {
+   "n": 10,
+   "method": "transfer_interp",
+   "runs": 8,
+   "start_median": 0.002770674410767732,
+   "final_median": 0.0026887732287820365,
+   "below2_final": 6
+  },
+  "10-layerwise": {
+   "n": 10,
+   "method": "layerwise",
+   "runs": 24,
+   "start_median": 0.1594036731482703,
+   "final_median": 0.12108761772137283,
+   "below2_final": 0
+  },
+  "10-gaussian": {
+   "n": 10,
+   "method": "gaussian",
+   "runs": 24,
+   "start_median": 0.30051365051950446,
+   "final_median": 0.01110997958686527,
+   "below2_final": 15
+  },
+  "10-random": {
+   "n": 10,
+   "method": "random",
+   "runs": 24,
+   "start_median": 0.9040528371673753,
+   "final_median": 0.039944549359323456,
+   "below2_final": 11
+  },
+  "12-learned": {
+   "n": 12,
+   "method": "learned",
+   "runs": 8,
+   "start_median": 0.00538367151397621,
+   "final_median": 0.004878788125533457,
+   "below2_final": 5
+  },
+  "12-learned_lr0.01": {
+   "n": 12,
+   "method": "learned_lr0.01",
+   "runs": 8,
+   "start_median": 0.00538367151397621,
+   "final_median": 0.004923968034270756,
+   "below2_final": 5
+  },
+  "12-learned_n4": {
+   "n": 12,
+   "method": "learned_n4",
+   "runs": 8,
+   "start_median": 0.009358513993803315,
+   "final_median": 0.006084823041262545,
+   "below2_final": 5
+  },
+  "12-transfer_near": {
+   "n": 12,
+   "method": "transfer_near",
+   "runs": 8,
+   "start_median": 0.003325681682068292,
+   "final_median": 0.003487381274803397,
+   "below2_final": 5
+  },
+  "12-transfer_interp": {
+   "n": 12,
+   "method": "transfer_interp",
+   "runs": 8,
+   "start_median": 0.003266569532831115,
+   "final_median": 0.0031551587995888846,
+   "below2_final": 5
+  },
+  "12-layerwise": {
+   "n": 12,
+   "method": "layerwise",
+   "runs": 24,
+   "start_median": 0.16245612414576752,
+   "final_median": 0.12515541280100476,
+   "below2_final": 0
+  },
+  "12-gaussian": {
+   "n": 12,
+   "method": "gaussian",
+   "runs": 24,
+   "start_median": 0.32839735011794663,
+   "final_median": 0.008046592332339755,
+   "below2_final": 15
+  },
+  "12-random": {
+   "n": 12,
+   "method": "random",
+   "runs": 24,
+   "start_median": 0.8763793533916336,
+   "final_median": 0.1671622084370043,
+   "below2_final": 6
+  },
+  "14-learned": {
+   "n": 14,
+   "method": "learned",
+   "runs": 8,
+   "start_median": 0.00573605021059096,
+   "final_median": 0.005118631275321454,
+   "below2_final": 5
+  },
+  "14-learned_lr0.01": {
+   "n": 14,
+   "method": "learned_lr0.01",
+   "runs": 8,
+   "start_median": 0.00573605021059096,
+   "final_median": 0.0051694982906437485,
+   "below2_final": 5
+  },
+  "14-learned_n4": {
+   "n": 14,
+   "method": "learned_n4",
+   "runs": 8,
+   "start_median": 0.00991861763373758,
+   "final_median": 0.006369977650532404,
+   "below2_final": 5
+  },
+  "14-transfer_near": {
+   "n": 14,
+   "method": "transfer_near",
+   "runs": 8,
+   "start_median": 0.00368432270047599,
+   "final_median": 0.003859022631040115,
+   "below2_final": 5
+  },
+  "14-transfer_interp": {
+   "n": 14,
+   "method": "transfer_interp",
+   "runs": 8,
+   "start_median": 0.0036380552673611843,
+   "final_median": 0.00350131315372728,
+   "below2_final": 5
+  },
+  "14-layerwise": {
+   "n": 14,
+   "method": "layerwise",
+   "runs": 24,
+   "start_median": 0.16463790747869078,
+   "final_median": 0.12813666652396327,
+   "below2_final": 0
+  },
+  "14-gaussian": {
+   "n": 14,
+   "method": "gaussian",
+   "runs": 24,
+   "start_median": 0.17140442351481378,
+   "final_median": 0.016926857604624264,
+   "below2_final": 14
+  },
+  "14-random": {
+   "n": 14,
+   "method": "random",
+   "runs": 24,
+   "start_median": 0.9821284376151443,
+   "final_median": 0.06290676730094133,
+   "below2_final": 11
+  },
+  "16-learned": {
+   "n": 16,
+   "method": "learned",
+   "runs": 8,
+   "start_median": 0.006010112921351839,
+   "final_median": 0.005295528648418025,
+   "below2_final": 5
+  },
+  "16-learned_lr0.01": {
+   "n": 16,
+   "method": "learned_lr0.01",
+   "runs": 8,
+   "start_median": 0.006010112921351839,
+   "final_median": 0.005351494268700539,
+   "below2_final": 5
+  },
+  "16-learned_n4": {
+   "n": 16,
+   "method": "learned_n4",
+   "runs": 8,
+   "start_median": 0.010347578841838484,
+   "final_median": 0.006586296980583133,
+   "below2_final": 5
+  },
+  "16-transfer_near": {
+   "n": 16,
+   "method": "transfer_near",
+   "runs": 8,
+   "start_median": 0.003963123234622017,
+   "final_median": 0.004128222353907003,
+   "below2_final": 5
+  },
+  "16-transfer_interp": {
+   "n": 16,
+   "method": "transfer_interp",
+   "runs": 8,
+   "start_median": 0.003926426674500594,
+   "final_median": 0.0037989386907441207,
+   "below2_final": 5
+  },
+  "16-layerwise": {
+   "n": 16,
+   "method": "layerwise",
+   "runs": 24,
+   "start_median": 0.16627528403890263,
+   "final_median": 0.13041031332533434,
+   "below2_final": 0
+  },
+  "16-gaussian": {
+   "n": 16,
+   "method": "gaussian",
+   "runs": 24,
+   "start_median": 0.22456147442525815,
+   "final_median": 0.009512968737609841,
+   "below2_final": 15
+  },
+  "16-random": {
+   "n": 16,
+   "method": "random",
+   "runs": 24,
+   "start_median": 0.8468944515239496,
+   "final_median": 0.10879111515853677,
+   "below2_final": 9
+  },
+  "18-learned": {
+   "n": 18,
+   "method": "learned",
+   "runs": 8,
+   "start_median": 0.0062292836125126,
+   "final_median": null,
+   "below2_final": null
+  },
+  "18-learned_lr0.01": {
+   "n": 18,
+   "method": "learned_lr0.01",
+   "runs": 8,
+   "start_median": 0.0062292836125126,
+   "final_median": null,
+   "below2_final": null
+  },
+  "18-learned_n4": {
+   "n": 18,
+   "method": "learned_n4",
+   "runs": 8,
+   "start_median": 0.01068669305014207,
+   "final_median": null,
+   "below2_final": null
+  },
+  "18-transfer_near": {
+   "n": 18,
+   "method": "transfer_near",
+   "runs": 8,
+   "start_median": 0.004186004376598402,
+   "final_median": null,
+   "below2_final": null
+  },
+  "18-transfer_interp": {
+   "n": 18,
+   "method": "transfer_interp",
+   "runs": 8,
+   "start_median": 0.00415671451081395,
+   "final_median": null,
+   "below2_final": null
+  },
+  "18-gaussian": {
+   "n": 18,
+   "method": "gaussian",
+   "runs": 24,
+   "start_median": 0.27542655953872847,
+   "final_median": null,
+   "below2_final": null
+  },
+  "18-random": {
+   "n": 18,
+   "method": "random",
+   "runs": 24,
+   "start_median": 0.8064554142448364,
+   "final_median": null,
+   "below2_final": null
+  }
+ },
+ "source_errors": [
+  0.09676535526011867,
+  0.06782075888109723,
+  0.04097070850953731,
+  0.019496454386129514,
+  0.007157088871684259,
+  0.0023172276405117927,
+  0.00145832097575827,
+  0.0006443925742219772,
+  0.0002928424684656699,
+  0.00020338950168973067,
+  7.21490550382715e-05,
+  6.427332401794821e-05
+ ]
+}

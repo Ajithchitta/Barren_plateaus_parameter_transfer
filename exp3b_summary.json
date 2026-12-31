@@ -1,0 +1,94 @@
+{
+ "summary": [
+  {
+   "p": 0.0,
+   "method": "learned",
+   "n6_start_median": 0.007202614161367313,
+   "n6_final_median": 0.007811620026670992,
+   "n8_start_median": 0.009798808291990846
+  },
+  {
+   "p": 0.0,
+   "method": "gaussian",
+   "n6_start_median": 0.23059484535649366,
+   "n6_final_median": 0.02046567253728233,
+   "n8_start_median": 0.2445340112756682
+  },
+  {
+   "p": 0.0,
+   "method": "random",
+   "n6_start_median": 0.8460495623185389,
+   "n6_final_median": 0.01996031114947204,
+   "n8_start_median": 0.7762623428909451
+  },
+  {
+   "p": 0.001,
+   "method": "learned",
+   "n6_start_median": 0.03175892224507167,
+   "n6_final_median": 0.029551277872819796,
+   "n8_start_median": 0.03529852544684159
+  },
+  {
+   "p": 0.001,
+   "method": "gaussian",
+   "n6_start_median": 0.24303595698920116,
+   "n6_final_median": 0.037680816978637316,
+   "n8_start_median": 0.2556875668883716
+  },
+  {
+   "p": 0.001,
+   "method": "random",
+   "n6_start_median": 0.8545123147293545,
+   "n6_final_median": 0.04813308662868321,
+   "n8_start_median": 0.7815820473831219
+  },
+  {
+   "p": 0.005,
+   "method": "learned",
+   "n6_start_median": 0.12370524983453766,
+   "n6_final_median": 0.09900265136006625,
+   "n8_start_median": 0.13053783319812962
+  },
+  {
+   "p": 0.005,
+   "method": "gaussian",
+   "n6_start_median": 0.29086143348273064,
+   "n6_final_median": 0.10258147063779363,
+   "n8_start_median": 0.29888881947439677
+  },
+  {
+   "p": 0.005,
+   "method": "random",
+   "n6_start_median": 0.8847746841922972,
+   "n6_final_median": 0.14670493635418586,
+   "n8_start_median": 0.8015479211873666
+  },
+  {
+   "p": 0.02,
+   "method": "learned",
+   "n6_start_median": 0.3936977319981563,
+   "n6_final_median": 0.3096917046629052,
+   "n8_start_median": 0.40765755537950504
+  },
+  {
+   "p": 0.02,
+   "method": "gaussian",
+   "n6_start_median": 0.44530415756793806,
+   "n6_final_median": 0.308713824679583,
+   "n8_start_median": 0.4538302672713574
+  },
+  {
+   "p": 0.02,
+   "method": "random",
+   "n6_start_median": 0.95885636220298,
+   "n6_final_median": 0.34215040608615255,
+   "n8_start_median": 0.8540126677968828
+  }
+ ],
+ "best_final_median": {
+  "0.0": 0.007811620026670992,
+  "0.001": 0.029551277872819796,
+  "0.005": 0.09900265136006625,
+  "0.02": 0.30807362444531217
+ }
+}

@@ -1,0 +1,13 @@
+H4 source errors (mHa): [0.01, 0.01, 0.07, 0.3, 0.84, 1.81]
+network step 0 0.9903
+network step 50 0.0147
+network step 100 0.0103
+network step 150 0.0051
+network step 200 0.0031
+network step 250 0.0029
+H6 R 1.3 done
+H6 R 1.1 done
+H6 R 0.7 done
+H6 R 0.9 done
+H6 R 1.5 done
+total 223s

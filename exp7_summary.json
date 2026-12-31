@@ -1,0 +1,199 @@
+{
+ "summary": {
+  "10-transfer_interp": {
+   "n": 10,
+   "method": "transfer_interp",
+   "runs": 6,
+   "start": 0.9081579041714142,
+   "final": 0.9288527781814033,
+   "final_min": 0.9189759231672722
+  },
+  "10-transfer_near": {
+   "n": 10,
+   "method": "transfer_near",
+   "runs": 6,
+   "start": 0.9013060228990061,
+   "final": 0.9288474523375831,
+   "final_min": 0.9189517170175526
+  },
+  "10-learned": {
+   "n": 10,
+   "method": "learned",
+   "runs": 6,
+   "start": 0.9066906786708828,
+   "final": 0.92885114087452,
+   "final_min": 0.9189771140168105
+  },
+  "10-ramp": {
+   "n": 10,
+   "method": "ramp",
+   "runs": 6,
+   "start": 0.8416702493302038,
+   "final": 0.928752078325908,
+   "final_min": 0.9188327200340989
+  },
+  "10-gaussian": {
+   "n": 10,
+   "method": "gaussian",
+   "runs": 18,
+   "start": 0.641733297304194,
+   "final": 0.9111076271676279,
+   "final_min": 0.823417217091714
+  },
+  "10-random": {
+   "n": 10,
+   "method": "random",
+   "runs": 18,
+   "start": 0.6100349594903269,
+   "final": 0.7964218000613144,
+   "final_min": 0.6332105309151137
+  },
+  "12-transfer_interp": {
+   "n": 12,
+   "method": "transfer_interp",
+   "runs": 6,
+   "start": 0.899610568744749,
+   "final": 0.9257613183079608,
+   "final_min": 0.9095751132080077
+  },
+  "12-transfer_near": {
+   "n": 12,
+   "method": "transfer_near",
+   "runs": 6,
+   "start": 0.8947048197337311,
+   "final": 0.925726984192303,
+   "final_min": 0.9095693043521691
+  },
+  "12-learned": {
+   "n": 12,
+   "method": "learned",
+   "runs": 6,
+   "start": 0.9092680750019988,
+   "final": 0.9257712723645684,
+   "final_min": 0.9095808233585605
+  },
+  "12-ramp": {
+   "n": 12,
+   "method": "ramp",
+   "runs": 6,
+   "start": 0.841445124485585,
+   "final": 0.9257163575113474,
+   "final_min": 0.9095316823039359
+  },
+  "12-gaussian": {
+   "n": 12,
+   "method": "gaussian",
+   "runs": 18,
+   "start": 0.5916264395245616,
+   "final": 0.9019951676827664,
+   "final_min": 0.8368251190989615
+  },
+  "12-random": {
+   "n": 12,
+   "method": "random",
+   "runs": 18,
+   "start": 0.6111717880759249,
+   "final": 0.8106319573262848,
+   "final_min": 0.6833816626482273
+  },
+  "14-transfer_interp": {
+   "n": 14,
+   "method": "transfer_interp",
+   "runs": 6,
+   "start": 0.8954772987227089,
+   "final": 0.9202961976251941,
+   "final_min": 0.8954685436762033
+  },
+  "14-transfer_near": {
+   "n": 14,
+   "method": "transfer_near",
+   "runs": 6,
+   "start": 0.8900007277738924,
+   "final": 0.9202569103653371,
+   "final_min": 0.8954488582748775
+  },
+  "14-learned": {
+   "n": 14,
+   "method": "learned",
+   "runs": 6,
+   "start": 0.897760213452839,
+   "final": 0.9202960426362361,
+   "final_min": 0.8954708164855245
+  },
+  "14-ramp": {
+   "n": 14,
+   "method": "ramp",
+   "runs": 6,
+   "start": 0.8382667836960614,
+   "final": 0.9202288870643482,
+   "final_min": 0.8954525713997956
+  },
+  "14-gaussian": {
+   "n": 14,
+   "method": "gaussian",
+   "runs": 18,
+   "start": 0.5971872663683964,
+   "final": 0.9055570589398785,
+   "final_min": 0.867644276562745
+  },
+  "14-random": {
+   "n": 14,
+   "method": "random",
+   "runs": 18,
+   "start": 0.6062969142136639,
+   "final": 0.8313151562420378,
+   "final_min": 0.6123848552777661
+  },
+  "16-transfer_interp": {
+   "n": 16,
+   "method": "transfer_interp",
+   "runs": 6,
+   "start": 0.8789971139404418,
+   "final": 0.9159173868180104,
+   "final_min": 0.872703106108688
+  },
+  "16-transfer_near": {
+   "n": 16,
+   "method": "transfer_near",
+   "runs": 6,
+   "start": 0.8677456935718347,
+   "final": 0.9158653362743762,
+   "final_min": 0.8726633118578085
+  },
+  "16-learned": {
+   "n": 16,
+   "method": "learned",
+   "runs": 6,
+   "start": 0.8777129775208355,
+   "final": 0.915926620564216,
+   "final_min": 0.872711511007941
+  },
+  "16-ramp": {
+   "n": 16,
+   "method": "ramp",
+   "runs": 6,
+   "start": 0.8445787480416791,
+   "final": 0.9158954435165694,
+   "final_min": 0.872533448566478
+  },
+  "16-gaussian": {
+   "n": 16,
+   "method": "gaussian",
+   "runs": 18,
+   "start": 0.630704414823497,
+   "final": 0.8901485570722709,
+   "final_min": 0.8285512040959129
+  },
+  "16-random": {
+   "n": 16,
+   "method": "random",
+   "runs": 18,
+   "start": 0.596108766303023,
+   "final": 0.7964162680024159,
+   "final_min": 0.67001744612829
+  }
+ },
+ "copy_beats_ramp_start": 24,
+ "copy_ge_ramp_end": 23,
+ "graphs": 24
+}

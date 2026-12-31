@@ -1,0 +1,32 @@
+source ratios: [(2.0, 0.9628), (2.0, 0.9606), (2.0, 0.9671), (3.0, 0.9125), (3.0, 0.9185), (3.0, 0.9631), (4.0, 0.9306), (4.0, 0.9391), (4.0, 0.9295), (5.0, 0.9266), (5.0, 0.9201), (5.0, 0.9138)]
+network step 0 0.1337
+network step 50 0.0574
+network step 100 0.0573
+network step 150 0.0572
+network step 200 0.0569
+network step 250 0.0571
+n 10 d 2.5 graph 0 done
+n 10 d 3.5 graph 0 done
+n 10 d 4.5 graph 0 done
+n 12 d 2.5 graph 0 done
+n 10 d 2.5 graph 1 done
+n 10 d 3.5 graph 1 done
+n 10 d 4.5 graph 1 done
+n 12 d 2.5 graph 1 done
+n 12 d 3.5 graph 0 done
+n 12 d 4.5 graph 0 done
+n 12 d 3.5 graph 1 done
+n 14 d 2.5 graph 0 done
+n 12 d 4.5 graph 1 done
+n 14 d 3.5 graph 0 done
+n 14 d 2.5 graph 1 done
+n 14 d 4.5 graph 0 done
+n 14 d 3.5 graph 1 done
+n 14 d 4.5 graph 1 done
+n 16 d 2.5 graph 0 done
+n 16 d 3.5 graph 0 done
+n 16 d 4.5 graph 0 done
+n 16 d 2.5 graph 1 done
+n 16 d 3.5 graph 1 done
+n 16 d 4.5 graph 1 done
+total 405s
